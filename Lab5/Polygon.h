@@ -11,12 +11,19 @@ struct Point {
 };
 
 template <typename T, std::size_t Vertices>
+class Polygon;
+
+template <typename T, std::size_t Vertices>
+void translate(Polygon<T, Vertices>& polygon, T dx, T dy);
+
+template <typename T, std::size_t Vertices>
 class Polygon {
     static_assert(Vertices >= 3, "A polygon needs at least three vertices");
     static_assert(std::is_arithmetic<T>::value&& !std::is_same<T, bool>::value,
                   "Coordinates must be numbers other than bool");
     Point<T> points_[Vertices];
     static std::size_t totalPolygonsDefined;
+    friend void translate<T, Vertices>(Polygon& polygon, T dx, T dy);
 public:
     explicit Polygon(const Point<T> (&points)[Vertices]);
     Polygon(const Polygon& other);

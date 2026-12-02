@@ -53,3 +53,16 @@ template class Polygon<int, 3>;
 template class Polygon<int, 4>;
 template class Polygon<int, 5>;
 template class Polygon<double, 3>;
+
+template <typename T, std::size_t Vertices>
+void translate(Polygon<T, Vertices>& polygon, T dx, T dy) {
+    for (auto& point : polygon.points_) {
+        point.x += dx;
+        point.y += dy;
+    }
+}
+
+template void translate<int, 3>(Polygon<int, 3>&, int, int);
+template void translate<int, 4>(Polygon<int, 4>&, int, int);
+template void translate<int, 5>(Polygon<int, 5>&, int, int);
+template void translate<double, 3>(Polygon<double, 3>&, double, double);
