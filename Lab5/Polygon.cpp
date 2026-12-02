@@ -66,3 +66,35 @@ template void translate<int, 3>(Polygon<int, 3>&, int, int);
 template void translate<int, 4>(Polygon<int, 4>&, int, int);
 template void translate<int, 5>(Polygon<int, 5>&, int, int);
 template void translate<double, 3>(Polygon<double, 3>&, double, double);
+
+template <typename T, std::size_t Vertices>
+bool calculateCentroid(const Polygon<T, Vertices>& polygon, Point<long double>& centroid) {
+    const auto& origin = polygon.vertex(0);
+    long double totalWeight = 0;
+    long double weightedX = 0;
+    long double weightedY = 0;
+
+    for (std::size_t i = 1; i + 1 < Vertices; ++i) {
+        const auto& a = polygon.vertex(i);
+        const auto& b = polygon.vertex(i + 1);
+        const long double weight = crossProduct(origin, a, b);
+        totalWeight += weight;
+        weightedX += weight * ((static_cast<long double>(a.x) - origin.x)
+                             + (static_cast<long double>(b.x) - origin.x));
+        weightedY += weight * ((static_cast<long double>(a.y) - origin.y)
+                             + (static_cast<long double>(b.y) - origin.y));
+    }
+
+    if (totalWeight == 0) {
+        return false;
+    }
+
+    centroid = {origin.x + weightedX / (3 * totalWeight),
+                origin.y + weightedY / (3 * totalWeight)};
+    return true;
+}
+
+template bool calculateCentroid<int, 3>(const Polygon<int, 3>&, Point<long double>&);
+template bool calculateCentroid<int, 4>(const Polygon<int, 4>&, Point<long double>&);
+template bool calculateCentroid<int, 5>(const Polygon<int, 5>&, Point<long double>&);
+template bool calculateCentroid<double, 3>(const Polygon<double, 3>&, Point<long double>&);

@@ -36,5 +36,8 @@ public:
 
 };
 
+template <typename T, std::size_t Vertices>
+bool calculateCentroid(const Polygon<T, Vertices>& polygon, Point<long double>& centroid);
+
 #endif
 #endif //LABS_OOP_POLYGON_H
