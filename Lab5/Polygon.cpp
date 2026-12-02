@@ -122,3 +122,55 @@ template void printPolygon<int, 3>(std::ostream&, const Polygon<int, 3>&);
 template void printPolygon<int, 4>(std::ostream&, const Polygon<int, 4>&);
 template void printPolygon<int, 5>(std::ostream&, const Polygon<int, 5>&);
 template void printPolygon<double, 3>(std::ostream&, const Polygon<double, 3>&);
+
+std::size_t Polygon<double, 4>::totalPolygonsDefined = 0;
+
+Polygon<double, 4>::Polygon(const Point<double> (&points)[4])
+    : points_{points[0], points[1], points[2], points[3]} {
+    ++totalPolygonsDefined;
+}
+
+Polygon<double, 4>::Polygon(const Polygon& other) : Polygon(other.points_) {}
+
+Polygon<double, 4>& Polygon<double, 4>::operator=(const Polygon& other) = default;
+
+const Point<double>& Polygon<double, 4>::vertex(std::size_t index) const {
+    return points_[index];
+}
+
+long double Polygon<double, 4>::area() const {
+    const long double signedDoubleArea =
+        crossProduct(points_[0], points_[1], points_[2]) +
+        crossProduct(points_[0], points_[2], points_[3]);
+    return (signedDoubleArea < 0 ? -signedDoubleArea : signedDoubleArea) / 2;
+}
+
+bool Polygon<double, 4>::isConvex() const {
+    const long double firstTurn = crossProduct(points_[0], points_[1], points_[2]);
+    if (firstTurn == 0) {
+        return false;
+    }
+
+    for (std::size_t i = 1; i < 4; ++i) {
+        const long double turn = crossProduct(
+            points_[i], points_[(i + 1) % 4], points_[(i + 2) % 4]);
+        if (turn == 0 || (turn > 0) != (firstTurn > 0)) {
+            return false;
+        }
+    }
+    return true;
+}
+
+std::size_t Polygon<double, 4>::getTotalPolygonsDefined() {
+    return totalPolygonsDefined;
+}
+
+template <>
+void printPolygon<double, 4>(std::ostream& out, const Polygon<double, 4>& polygon) {
+    out << "Quadrilateral:";
+    printVertices(out, polygon);
+    out << " | Convex: " << (polygon.isConvex() ? "yes" : "no") << '\n';
+}
+
+template void translate<double, 4>(Polygon<double, 4>&, double, double);
+template bool calculateCentroid<double, 4>(const Polygon<double, 4>&, Point<long double>&);

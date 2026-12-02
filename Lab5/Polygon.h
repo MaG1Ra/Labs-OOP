@@ -36,10 +36,31 @@ public:
 
 };
 
+template <>
+class Polygon<double, 4> {
+public:
+    explicit Polygon(const Point<double> (&points)[4]);
+    Polygon(const Polygon& other);
+    Polygon& operator=(const Polygon& other);
+
+    const Point<double>& vertex(std::size_t index) const;
+    long double area() const;
+    bool isConvex() const;
+    static std::size_t getTotalPolygonsDefined();
+
+private:
+    Point<double> points_[4];
+    static std::size_t totalPolygonsDefined;
+
+    friend void translate<double, 4>(Polygon& polygon, double dx, double dy);
+};
+
 template <typename T, std::size_t Vertices>
 bool calculateCentroid(const Polygon<T, Vertices>& polygon, Point<long double>& centroid);
 
 template <typename T, std::size_t Vertices>
 void printPolygon(std::ostream& out, const Polygon<T, Vertices>& polygon);
 
+template <>
+void printPolygon<double, 4>(std::ostream& out, const Polygon<double, 4>& polygon);
 #endif //LABS_OOP_POLYGON_H
