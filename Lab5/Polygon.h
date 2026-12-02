@@ -39,5 +39,7 @@ public:
 template <typename T, std::size_t Vertices>
 bool calculateCentroid(const Polygon<T, Vertices>& polygon, Point<long double>& centroid);
 
-#endif
+template <typename T, std::size_t Vertices>
+void printPolygon(std::ostream& out, const Polygon<T, Vertices>& polygon);
+
 #endif //LABS_OOP_POLYGON_H

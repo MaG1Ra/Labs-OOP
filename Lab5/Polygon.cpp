@@ -98,3 +98,27 @@ template bool calculateCentroid<int, 3>(const Polygon<int, 3>&, Point<long doubl
 template bool calculateCentroid<int, 4>(const Polygon<int, 4>&, Point<long double>&);
 template bool calculateCentroid<int, 5>(const Polygon<int, 5>&, Point<long double>&);
 template bool calculateCentroid<double, 3>(const Polygon<double, 3>&, Point<long double>&);
+
+namespace {
+
+    template <typename T, std::size_t Vertices>
+    void printVertices(std::ostream& out, const Polygon<T, Vertices>& polygon) {
+        for (std::size_t i = 0; i < Vertices; ++i) {
+            const auto& point = polygon.vertex(i);
+            out << " (" << +point.x << ", " << +point.y << ')';
+        }
+    }
+
+}
+
+template <typename T, std::size_t Vertices>
+void printPolygon(std::ostream& out, const Polygon<T, Vertices>& polygon) {
+    out << "Polygon with " << Vertices << " vertices:";
+    printVertices(out, polygon);
+    out << '\n';
+}
+
+template void printPolygon<int, 3>(std::ostream&, const Polygon<int, 3>&);
+template void printPolygon<int, 4>(std::ostream&, const Polygon<int, 4>&);
+template void printPolygon<int, 5>(std::ostream&, const Polygon<int, 5>&);
+template void printPolygon<double, 3>(std::ostream&, const Polygon<double, 3>&);
