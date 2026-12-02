@@ -1,0 +1,463 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Лабораторная работа №5: Класс Polygon&lt; double, 4 &gt;</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Лабораторная работа №5
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('class_polygon_3_01double_00_014_01_4.html','','class_polygon_3_01double_00_014_01_4-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Класс Polygon&lt; double, 4 &gt;</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Полная специализация для четырёхугольника с координатами double.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="_polygon_8h_source.html">Polygon.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a1bc4d57a7e47a4fb80f6f8a32317346f" id="r_a1bc4d57a7e47a4fb80f6f8a32317346f"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a1bc4d57a7e47a4fb80f6f8a32317346f">Polygon</a> (const <a class="el" href="struct_point.html">Point</a>&lt; double &gt;(&amp;points)[4])</td></tr>
+<tr class="memdesc:a1bc4d57a7e47a4fb80f6f8a32317346f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Создаёт четырёхугольник и увеличивает счётчик объектов.  <br /></td></tr>
+<tr class="memitem:a81736a9d174216e8a4cefe717a34b023" id="r_a81736a9d174216e8a4cefe717a34b023"><td class="memItemLeft">&#160;</td><td class="memItemRight"><a class="el" href="#a81736a9d174216e8a4cefe717a34b023">Polygon</a> (const <a class="el" href="class_polygon.html">Polygon</a> &amp;other)</td></tr>
+<tr class="memdesc:a81736a9d174216e8a4cefe717a34b023"><td class="mdescLeft">&#160;</td><td class="mdescRight">Создаёт копию четырёхугольника и увеличивает счётчик объектов.  <br /></td></tr>
+<tr class="memitem:a567245f0015ca1f44eda50305babed38" id="r_a567245f0015ca1f44eda50305babed38"><td class="memItemLeft"><a class="el" href="class_polygon.html">Polygon</a> &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a567245f0015ca1f44eda50305babed38">operator=</a> (const <a class="el" href="class_polygon.html">Polygon</a> &amp;other)</td></tr>
+<tr class="memdesc:a567245f0015ca1f44eda50305babed38"><td class="mdescLeft">&#160;</td><td class="mdescRight">Копирует вершины в существующий четырёхугольник.  <br /></td></tr>
+<tr class="memitem:a4711f59e34294fcb5d8147a9bd5fde56" id="r_a4711f59e34294fcb5d8147a9bd5fde56"><td class="memItemLeft">const <a class="el" href="struct_point.html">Point</a>&lt; double &gt; &amp;&#160;</td><td class="memItemRight"><a class="el" href="#a4711f59e34294fcb5d8147a9bd5fde56">vertex</a> (std::size_t index) const</td></tr>
+<tr class="memdesc:a4711f59e34294fcb5d8147a9bd5fde56"><td class="mdescLeft">&#160;</td><td class="mdescRight">Даёт доступ к одной вершине для чтения.  <br /></td></tr>
+<tr class="memitem:a5bc33f66c0885a7dbc4c191877369a01" id="r_a5bc33f66c0885a7dbc4c191877369a01"><td class="memItemLeft">long double&#160;</td><td class="memItemRight"><a class="el" href="#a5bc33f66c0885a7dbc4c191877369a01">area</a> () const</td></tr>
+<tr class="memdesc:a5bc33f66c0885a7dbc4c191877369a01"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вычисляет площадь четырёхугольника по двум треугольникам.  <br /></td></tr>
+<tr class="memitem:a63370c6eff857259f30b3b447dc32163" id="r_a63370c6eff857259f30b3b447dc32163"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a63370c6eff857259f30b3b447dc32163">isConvex</a> () const</td></tr>
+<tr class="memdesc:a63370c6eff857259f30b3b447dc32163"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет строгую выпуклость четырёхугольника.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Открытые статические члены</h2></td></tr>
+<tr class="memitem:adf891808606e0c6c6bf9a7ae2c882b78" id="r_adf891808606e0c6c6bf9a7ae2c882b78"><td class="memItemLeft">static std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#adf891808606e0c6c6bf9a7ae2c882b78">getTotalPolygonsDefined</a> ()</td></tr>
+<tr class="memdesc:adf891808606e0c6c6bf9a7ae2c882b78"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает число созданных четырёхугольников этого типа.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-attribs" class="groupheader"><a id="pri-attribs" name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:af197294d3af2cd1539acf9b0ed3a732d" id="r_af197294d3af2cd1539acf9b0ed3a732d"><td class="memItemLeft"><a class="el" href="struct_point.html">Point</a>&lt; double &gt;&#160;</td><td class="memItemRight"><a class="el" href="#af197294d3af2cd1539acf9b0ed3a732d">points_</a> [4]</td></tr>
+<tr class="memdesc:af197294d3af2cd1539acf9b0ed3a732d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Четыре вершины в порядке обхода границы.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pri-static-attribs" class="groupheader"><a id="pri-static-attribs" name="pri-static-attribs"></a>
+Закрытые статические данные</h2></td></tr>
+<tr class="memitem:a44dc077ea7b7d8652cc8837e62365ae3" id="r_a44dc077ea7b7d8652cc8837e62365ae3"><td class="memItemLeft">static std::size_t&#160;</td><td class="memItemRight"><a class="el" href="#a44dc077ea7b7d8652cc8837e62365ae3">totalPolygonsDefined</a></td></tr>
+<tr class="memdesc:a44dc077ea7b7d8652cc8837e62365ae3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Число созданных объектов специализированного класса.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-friends" class="groupheader"><a id="friends" name="friends"></a>
+Друзья</h2></td></tr>
+<tr class="memitem:ab765c940a3eae3f5ddddb1b4725b6c53" id="r_ab765c940a3eae3f5ddddb1b4725b6c53"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ab765c940a3eae3f5ddddb1b4725b6c53">translate</a> (<a class="el" href="class_polygon.html">Polygon</a> &amp;polygon, double dx, double dy)</td></tr>
+<tr class="memdesc:ab765c940a3eae3f5ddddb1b4725b6c53"><td class="mdescLeft">&#160;</td><td class="mdescRight">Даёт функции переноса доступ к закрытому массиву четырёхугольника.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Полная специализация для четырёхугольника с координатами double. </p>
+<p>Площадь вычисляется по двум слагаемым без цикла. Метод <a class="el" href="#a63370c6eff857259f30b3b447dc32163" title="Проверяет строгую выпуклость четырёхугольника.">isConvex()</a> проверяет строгую выпуклость по направлению поворотов. </p>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="a1bc4d57a7e47a4fb80f6f8a32317346f" name="a1bc4d57a7e47a4fb80f6f8a32317346f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1bc4d57a7e47a4fb80f6f8a32317346f">&#9670;&#160;</a></span>Polygon() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_polygon.html">Polygon</a>&lt; double, 4 &gt;::Polygon </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_point.html">Point</a>&lt; double &gt;(&amp;)</td>          <td class="paramname"><span class="paramname"><em>points</em></span>[4]</td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel explicit">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Создаёт четырёхугольник и увеличивает счётчик объектов. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">points</td><td>Четыре вершины в порядке обхода границы. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a81736a9d174216e8a4cefe717a34b023" name="a81736a9d174216e8a4cefe717a34b023"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a81736a9d174216e8a4cefe717a34b023">&#9670;&#160;</a></span>Polygon() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_polygon.html">Polygon</a>&lt; double, 4 &gt;::Polygon </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_polygon.html">Polygon</a>&lt; double, 4 &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Создаёт копию четырёхугольника и увеличивает счётчик объектов. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>Четырёхугольник, вершины которого копируются. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
+<a id="a5bc33f66c0885a7dbc4c191877369a01" name="a5bc33f66c0885a7dbc4c191877369a01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5bc33f66c0885a7dbc4c191877369a01">&#9670;&#160;</a></span>area()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">long double <a class="el" href="class_polygon.html">Polygon</a>&lt; double, 4 &gt;::area </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Вычисляет площадь четырёхугольника по двум треугольникам. </p>
+<dl class="section pre"><dt>Предусловие</dt><dd>Вершины простого четырёхугольника заданы в порядке обхода границы. </dd></dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Неотрицательная площадь. Для вырожденной фигуры возвращается ноль. </dd></dl>
+
+</div>
+</div>
+<a id="adf891808606e0c6c6bf9a7ae2c882b78" name="adf891808606e0c6c6bf9a7ae2c882b78"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adf891808606e0c6c6bf9a7ae2c882b78">&#9670;&#160;</a></span>getTotalPolygonsDefined()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t <a class="el" href="class_polygon.html">Polygon</a>&lt; double, 4 &gt;::getTotalPolygonsDefined </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Возвращает число созданных четырёхугольников этого типа. </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Накопленное число созданных объектов, включая копии. </dd></dl>
+
+</div>
+</div>
+<a id="a63370c6eff857259f30b3b447dc32163" name="a63370c6eff857259f30b3b447dc32163"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63370c6eff857259f30b3b447dc32163">&#9670;&#160;</a></span>isConvex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="class_polygon.html">Polygon</a>&lt; double, 4 &gt;::isConvex </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Проверяет строгую выпуклость четырёхугольника. </p>
+<dl class="section return"><dt>Возвращает</dt><dd><code>true</code>, если ориентированные площади всех последовательных троек вершин ненулевые и имеют один знак. </dd></dl>
+
+</div>
+</div>
+<a id="a567245f0015ca1f44eda50305babed38" name="a567245f0015ca1f44eda50305babed38"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a567245f0015ca1f44eda50305babed38">&#9670;&#160;</a></span>operator=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_polygon.html">Polygon</a>&lt; double, 4 &gt; &amp; <a class="el" href="class_polygon.html">Polygon</a>&lt; double, 4 &gt;::operator= </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_polygon.html">Polygon</a>&lt; double, 4 &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Копирует вершины в существующий четырёхугольник. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">other</td><td>Четырёхугольник, вершины которого копируются. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Ссылка на получатель присваивания. </dd></dl>
+
+</div>
+</div>
+<a id="a4711f59e34294fcb5d8147a9bd5fde56" name="a4711f59e34294fcb5d8147a9bd5fde56"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4711f59e34294fcb5d8147a9bd5fde56">&#9670;&#160;</a></span>vertex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="struct_point.html">Point</a>&lt; double &gt; &amp; <a class="el" href="class_polygon.html">Polygon</a>&lt; double, 4 &gt;::vertex </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>index</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Даёт доступ к одной вершине для чтения. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">index</td><td>Индекс вершины от 0 до 3. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>Константная ссылка на вершину. </dd></dl>
+
+</div>
+</div>
+<a name="doc-related-members" id="doc-related-members"></a><h2 id="header-doc-related-members" class="groupheader">Друзья класса и относящимся к классу обозначения</h2>
+<a id="ab765c940a3eae3f5ddddb1b4725b6c53" name="ab765c940a3eae3f5ddddb1b4725b6c53"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab765c940a3eae3f5ddddb1b4725b6c53">&#9670;&#160;</a></span>translate</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void translate </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_polygon.html">Polygon</a>&lt; double, 4 &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>polygon</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>dx</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>dy</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Даёт функции переноса доступ к закрытому массиву четырёхугольника. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">polygon</td><td>Четырёхугольник, вершины которого сдвигаются. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dx</td><td>Сдвиг вдоль оси X. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">dy</td><td>Сдвиг вдоль оси Y. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="af197294d3af2cd1539acf9b0ed3a732d" name="af197294d3af2cd1539acf9b0ed3a732d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af197294d3af2cd1539acf9b0ed3a732d">&#9670;&#160;</a></span>points_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_point.html">Point</a>&lt;double&gt; <a class="el" href="class_polygon.html">Polygon</a>&lt; double, 4 &gt;::points_[4]</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Четыре вершины в порядке обхода границы. </p>
+
+</div>
+</div>
+<a id="a44dc077ea7b7d8652cc8837e62365ae3" name="a44dc077ea7b7d8652cc8837e62365ae3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a44dc077ea7b7d8652cc8837e62365ae3">&#9670;&#160;</a></span>totalPolygonsDefined</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t <a class="el" href="class_polygon.html">Polygon</a>&lt; double, 4 &gt;::totalPolygonsDefined</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel private">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Число созданных объектов специализированного класса. </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li><a class="el" href="_polygon_8h_source.html">Polygon.h</a></li>
+<li><a class="el" href="_polygon_8cpp.html">Polygon.cpp</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="class_polygon_3_01double_00_014_01_4.html">Polygon&lt; double, 4 &gt;</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -67,16 +67,22 @@ template void translate<int, 4>(Polygon<int, 4>&, int, int);
 template void translate<int, 5>(Polygon<int, 5>&, int, int);
 template void translate<double, 3>(Polygon<double, 3>&, double, double);
 
-template <typename T, std::size_t Vertices>
-bool calculateCentroid(const Polygon<T, Vertices>& polygon, Point<long double>& centroid) {
-    const auto& origin = polygon.vertex(0);
+namespace {
+
+template <typename T>
+long double centroidAndDoubleArea(const Point<T>* points, std::size_t count, Point<long double>& centroid) {
+    if (count < 3) {
+        return 0;
+    }
+
+    const auto& origin = points[0];
     long double totalWeight = 0;
     long double weightedX = 0;
     long double weightedY = 0;
 
-    for (std::size_t i = 1; i + 1 < Vertices; ++i) {
-        const auto& a = polygon.vertex(i);
-        const auto& b = polygon.vertex(i + 1);
+    for (std::size_t i = 1; i + 1 < count; ++i) {
+        const auto& a = points[i];
+        const auto& b = points[i + 1];
         const long double weight = crossProduct(origin, a, b);
         totalWeight += weight;
         weightedX += weight * ((static_cast<long double>(a.x) - origin.x)
@@ -85,13 +91,41 @@ bool calculateCentroid(const Polygon<T, Vertices>& polygon, Point<long double>& 
                              + (static_cast<long double>(b.y) - origin.y));
     }
 
-    if (totalWeight == 0) {
-        return false;
+    if (totalWeight != 0) {
+        centroid = {origin.x + weightedX / (3 * totalWeight),
+                    origin.y + weightedY / (3 * totalWeight)};
     }
+    return totalWeight;
+}
 
-    centroid = {origin.x + weightedX / (3 * totalWeight),
-                origin.y + weightedY / (3 * totalWeight)};
-    return true;
+} // namespace
+
+template <typename T, std::size_t Vertices>
+bool calculateCentroid(const Polygon<T, Vertices>& polygon,
+                       Point<long double>& centroid) {
+    return centroidAndDoubleArea(&polygon.vertex(0), Vertices, centroid) != 0;
+}
+
+bool calculateGeometry(const std::vector<Point<double>>& points,
+                       long double& area, Point<long double>& centroid) {
+    const auto weight = centroidAndDoubleArea(points.data(), points.size(), centroid);
+    area = (weight < 0 ? -weight : weight) / 2;
+    return weight != 0;
+}
+
+void printPolygon(std::ostream& out, const std::vector<Point<double>>& points) {
+    out << "Polygon with " << points.size() << " vertices:";
+    for (const auto& point : points) {
+        out << " (" << point.x << ", " << point.y << ')';
+    }
+    out << '\n';
+}
+
+void translate(std::vector<Point<double>>& points, double dx, double dy) {
+    for (auto& point : points) {
+        point.x += dx;
+        point.y += dy;
+    }
 }
 
 template bool calculateCentroid<int, 3>(const Polygon<int, 3>&, Point<long double>&);
@@ -174,3 +208,13 @@ void printPolygon<double, 4>(std::ostream& out, const Polygon<double, 4>& polygo
 
 template void translate<double, 4>(Polygon<double, 4>&, double, double);
 template bool calculateCentroid<double, 4>(const Polygon<double, 4>&, Point<long double>&);
+
+PolygonReadCounter::PolygonReadCounter() : totalPolygonsRead_(0) {}
+
+void PolygonReadCounter::recordRead() {
+    ++totalPolygonsRead_;
+}
+
+std::size_t PolygonReadCounter::getTotalPolygonsRead() const {
+    return totalPolygonsRead_;
+}

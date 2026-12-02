@@ -1,0 +1,311 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Лабораторная работа №5: Файл main.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Лабораторная работа №5
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Поиск" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('main_8cpp.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Файл main.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Чтение фигур из файла и демонстрация геометрических операций.  
+<a href="#details">Подробнее...</a></p>
+<div class="textblock"><code>#include &quot;<a class="el" href="_polygon_8h_source.html">Polygon.h</a>&quot;</code><br />
+<code>#include &lt;fstream&gt;</code><br />
+<code>#include &lt;iostream&gt;</code><br />
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Функции</h2></td></tr>
+<tr class="memitem:ad7937a683016ab3a318dd00d3cb75762" id="r_ad7937a683016ab3a318dd00d3cb75762"><td class="memTemplParams" colspan="2">template&lt;std::size_t Vertices&gt; </td></tr>
+<tr class="memitem:ad7937a683016ab3a318dd00d3cb75762 template"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ad7937a683016ab3a318dd00d3cb75762">checkTranslation</a> (<a class="el" href="class_polygon.html">Polygon</a>&lt; double, Vertices &gt; &amp;polygon, const <a class="el" href="struct_point.html">Point</a>&lt; double &gt;(&amp;original)[Vertices])</td></tr>
+<tr class="memdesc:ad7937a683016ab3a318dd00d3cb75762"><td class="mdescLeft">&#160;</td><td class="mdescRight">Переносит фигуру и сверяет новые координаты с исходными.  <br /></td></tr>
+<tr class="memitem:a7d73feb5c45cc235b7dafa8e2667a323" id="r_a7d73feb5c45cc235b7dafa8e2667a323"><td class="memTemplParams" colspan="2">template&lt;std::size_t Vertices&gt; </td></tr>
+<tr class="memitem:a7d73feb5c45cc235b7dafa8e2667a323 template"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a7d73feb5c45cc235b7dafa8e2667a323">readAndPrintPolygon</a> (std::istream &amp;input, std::size_t number)</td></tr>
+<tr class="memdesc:a7d73feb5c45cc235b7dafa8e2667a323"><td class="mdescLeft">&#160;</td><td class="mdescRight">Считывает фигуру с фиксированным числом вершин и выводит её свойства.  <br /></td></tr>
+<tr class="memitem:a2d83c8ed8f0642cfc0686f30df5737e7" id="r_a2d83c8ed8f0642cfc0686f30df5737e7"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a2d83c8ed8f0642cfc0686f30df5737e7">readAndPrintOtherPolygon</a> (std::istream &amp;input, std::size_t number, int vertexCount)</td></tr>
+<tr class="memdesc:a2d83c8ed8f0642cfc0686f30df5737e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Считывает фигуру, число вершин которой определяется при запуске.  <br /></td></tr>
+<tr class="memitem:a0ddf1224851353fc92bfbff6f499fa97" id="r_a0ddf1224851353fc92bfbff6f499fa97"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a0ddf1224851353fc92bfbff6f499fa97">main</a> (int argc, char *argv[])</td></tr>
+<tr class="memdesc:a0ddf1224851353fc92bfbff6f499fa97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Обрабатывает входной файл и выводит итоговые счётчики.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Чтение фигур из файла и демонстрация геометрических операций. </p>
+<p>Программа читает записи до конца файла и показывает вершины, площадь и центроид каждой фигуры. Для четырёхугольников выводится выпуклость. На первой фигуре демонстрируется перенос с проверкой координат.</p>
+<dl class="section user"><dt>Формат входного файла</dt><dd>Каждая запись начинается с числа вершин <code>N</code>. За ним идут <code>N</code> пар координат в порядке обхода границы. Пример записи треугольника — <span class="tt">3 0 0 6 0 0 3</span>. </dd></dl>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Функции</h2>
+<a id="ad7937a683016ab3a318dd00d3cb75762" name="ad7937a683016ab3a318dd00d3cb75762"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad7937a683016ab3a318dd00d3cb75762">&#9670;&#160;</a></span>checkTranslation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::size_t Vertices&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">bool checkTranslation </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_polygon.html">Polygon</a>&lt; double, Vertices &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>polygon</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_point.html">Point</a>&lt; double &gt;(&amp;)</td>          <td class="paramname"><span class="paramname"><em>original</em></span>[Vertices]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Переносит фигуру и сверяет новые координаты с исходными. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Vertices</td><td>Количество вершин фигуры. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">polygon</td><td>Многоугольник, который переносится на (1, -1). </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">original</td><td>Массив координат до переноса. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd><code>true</code>, если для каждой вершины получился ожидаемый сдвиг. </dd></dl>
+
+</div>
+</div>
+<a id="a0ddf1224851353fc92bfbff6f499fa97" name="a0ddf1224851353fc92bfbff6f499fa97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0ddf1224851353fc92bfbff6f499fa97">&#9670;&#160;</a></span>main()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int main </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>argc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">char *</td>          <td class="paramname"><span class="paramname"><em>argv</em></span>[]&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Обрабатывает входной файл и выводит итоговые счётчики. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">argc</td><td>Количество аргументов командной строки. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">argv</td><td>Аргументы командной строки. <code>argv</code>[1] задаёт путь к файлу. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Возвращаемые значения</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname">0</td><td>Файл обработан успешно. </td></tr>
+    <tr><td class="paramname">1</td><td>Ошибка открытия, чтения или проверки. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Заметки</dt><dd>При запуске без аргументов файл polygons.txt ищется в рабочей папке. </dd></dl>
+
+</div>
+</div>
+<a id="a2d83c8ed8f0642cfc0686f30df5737e7" name="a2d83c8ed8f0642cfc0686f30df5737e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d83c8ed8f0642cfc0686f30df5737e7">&#9670;&#160;</a></span>readAndPrintOtherPolygon()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool readAndPrintOtherPolygon </td>
+          <td>(</td>
+          <td class="paramtype">std::istream &amp;</td>          <td class="paramname"><span class="paramname"><em>input</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>number</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>vertexCount</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Считывает фигуру, число вершин которой определяется при запуске. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">input</td><td>Входной поток, установленный перед первой парой координат. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">number</td><td>Порядковый номер фигуры в файле, начиная с единицы. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">vertexCount</td><td>Число координатных пар для чтения. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section pre"><dt>Предусловие</dt><dd><code class="param">vertexCount</code> не меньше пяти. </dd></dl>
+<dl class="section return"><dt>Возвращает</dt><dd><code>true</code>, если координаты считаны и проверка первой фигуры прошла. </dd></dl>
+
+</div>
+</div>
+<a id="a7d73feb5c45cc235b7dafa8e2667a323" name="a7d73feb5c45cc235b7dafa8e2667a323"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d73feb5c45cc235b7dafa8e2667a323">&#9670;&#160;</a></span>readAndPrintPolygon()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::size_t Vertices&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">bool readAndPrintPolygon </td>
+          <td>(</td>
+          <td class="paramtype">std::istream &amp;</td>          <td class="paramname"><span class="paramname"><em>input</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t</td>          <td class="paramname"><span class="paramname"><em>number</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Считывает фигуру с фиксированным числом вершин и выводит её свойства. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">Vertices</td><td>Количество координатных пар, которые нужно считать. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in,out]</td><td class="paramname">input</td><td>Входной поток, установленный перед первой парой координат. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">number</td><td>Порядковый номер фигуры в файле, начиная с единицы. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd><code>true</code>, если координаты считаны и проверки прошли. </dd></dl>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="main_8cpp.html">main.cpp</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

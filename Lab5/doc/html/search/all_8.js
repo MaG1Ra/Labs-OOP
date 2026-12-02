@@ -1,0 +1,6 @@
+var searchData=
+[
+  ['totalpolygonsdefined_0',['totalPolygonsDefined',['../class_polygon.html#a08ebd1016550034b5b9f4a97f89cc263',1,'Polygon::totalPolygonsDefined'],['../class_polygon_3_01double_00_014_01_4.html#a44dc077ea7b7d8652cc8837e62365ae3',1,'Polygon&lt; double, 4 &gt;::totalPolygonsDefined']]],
+  ['totalpolygonsread_5f_1',['totalPolygonsRead_',['../class_polygon_read_counter.html#a1b0ed2cc729035f121cdace7dc7f7261',1,'PolygonReadCounter']]],
+  ['translate_2',['translate',['../class_polygon.html#a4efda3907a9adca37c90d1f815e256d8',1,'Polygon::translate()'],['../class_polygon_3_01double_00_014_01_4.html#ab765c940a3eae3f5ddddb1b4725b6c53',1,'Polygon&lt; double, 4 &gt;::translate()'],['../_polygon_8cpp.html#a35adb2c8855021c25215fe6b24be0765',1,'translate(Polygon&lt; T, Vertices &gt; &amp;polygon, T dx, T dy):&#160;Polygon.cpp'],['../_polygon_8cpp.html#a46a5583aae04d7db7a0d46101217a348',1,'translate(std::vector&lt; Point&lt; double &gt; &gt; &amp;points, double dx, double dy):&#160;Polygon.cpp'],['../_polygon_8h.html#a35adb2c8855021c25215fe6b24be0765',1,'translate(Polygon&lt; T, Vertices &gt; &amp;polygon, T dx, T dy):&#160;Polygon.cpp'],['../_polygon_8h.html#a46a5583aae04d7db7a0d46101217a348',1,'translate(std::vector&lt; Point&lt; double &gt; &gt; &amp;points, double dx, double dy):&#160;Polygon.cpp']]]
+];
